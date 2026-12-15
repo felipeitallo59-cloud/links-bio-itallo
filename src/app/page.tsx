@@ -21,7 +21,7 @@ export default function Home() {
         </h1>
       </header>
 
-      <main className="flex-1 bg-[linear-gradient(0deg,#8d857b_0%,#3a3631_38%,#0b0a09_72%,#000_100%)] px-4 pb-14 pt-6 sm:px-6 sm:pt-10">
+      <main className="flex-1 bg-[linear-gradient(0deg,#5f5951_0%,#2a2723_38%,#090807_72%,#000_100%)] px-4 pb-14 pt-6 sm:px-6 sm:pt-10">
         <div className="mx-auto grid w-full max-w-[440px] gap-4 md:max-w-[1000px] md:grid-cols-2 md:gap-5">
           <div className="rise md:col-span-2">
             <PhotoBanner banner={hero} preload />

@@ -1,7 +1,7 @@
 import type { Metadata, Viewport } from "next";
 import { Manrope, Marcellus_SC, Mrs_Saint_Delafield } from "next/font/google";
 import { Analytics } from "@vercel/analytics/next";
-import { profile } from "@/data/links";
+import { basePath, profile } from "@/data/links";
 import "./globals.css";
 
 const sans = Manrope({
@@ -45,7 +45,7 @@ export const metadata: Metadata = {
     description: profile.description,
     images: [profile.photo],
   },
-  icons: { icon: "/icon.png", apple: "/icon.png" },
+  icons: { icon: `${basePath}/icon.png`, apple: `${basePath}/icon.png` },
 };
 
 export const viewport: Viewport = {

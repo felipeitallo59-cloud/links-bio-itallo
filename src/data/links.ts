@@ -3,13 +3,19 @@
  * Para adicionar, remover ou reordenar um link, edite só este arquivo.
  */
 
+/**
+ * A página é publicada em itallomota.com.br/bio.
+ * Todo arquivo de public/ precisa deste prefixo (o next.config também o usa).
+ */
+export const basePath = "/bio";
+
 export const profile = {
   name: "Itallo Mota",
   topics: ["Negócios", "Hábitos", "Finanças", "Fé"],
   headline: "Compartilho tudo o que aprendo no caminho.",
   /** Usada na prévia de compartilhamento (WhatsApp, redes). */
-  photo: "/itallo.jpg",
-  siteUrl: "https://links-bio-itallo.vercel.app",
+  photo: `${basePath}/itallo.jpg`,
+  siteUrl: "https://itallomota.com.br",
   description:
     "Negócios, hábitos, finanças e fé. Todos os canais de Itallo Mota em um só lugar.",
 };
@@ -53,7 +59,7 @@ export const hero: Banner = {
   cta: "Assistir no YouTube",
   icon: "youtube",
   href: "https://www.youtube.com/@itallomota1?sub_confirmation=1",
-  photo: "/itallo-evento.jpg",
+  photo: `${basePath}/itallo-evento.jpg`,
   theme: "dark",
 };
 
@@ -66,7 +72,7 @@ export const jobs: Banner = {
   cta: "Ver vagas",
   icon: "arrow",
   href: "https://vagas.cppem.com.br",
-  photo: "/itallo-time.jpg",
+  photo: `${basePath}/itallo-time.jpg`,
   theme: "light",
 };
 

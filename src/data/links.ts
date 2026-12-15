@@ -106,8 +106,8 @@ export const footerSocials: FooterLink[] = [
   {
     network: "tiktok",
     label: "TikTok",
-    handle: "@itallo.mota",
-    href: "https://www.tiktok.com/@itallo.mota",
+    handle: "@itallo.mota1",
+    href: "https://www.tiktok.com/@itallo.mota1",
   },
   {
     network: "threads",

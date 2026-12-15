@@ -1,0 +1,124 @@
+/**
+ * Todo o conteúdo da página fica aqui.
+ * Para adicionar, remover ou reordenar um link, edite só este arquivo.
+ */
+
+export const profile = {
+  name: "Itallo Mota",
+  topics: ["Negócios", "Hábitos", "Finanças", "Fé"],
+  headline: "Compartilho tudo o que aprendo no caminho.",
+  /** Usada na prévia de compartilhamento (WhatsApp, redes). */
+  photo: "/itallo.jpg",
+  siteUrl: "https://links-bio-itallo.vercel.app",
+  description:
+    "Negócios, hábitos, finanças e fé. Todos os canais de Itallo Mota em um só lugar.",
+};
+
+export type Network =
+  | "youtube"
+  | "instagram"
+  | "linkedin"
+  | "tiktok"
+  | "threads"
+  | "facebook";
+
+export type SocialLink = {
+  network: Network;
+  label: string;
+  handle: string;
+  blurb: string;
+  cta: string;
+  href: string;
+};
+
+export type FooterLink = Pick<SocialLink, "network" | "label" | "handle" | "href">;
+
+export type Banner = {
+  event: string;
+  eyebrow: string;
+  title: string;
+  text?: string;
+  cta: string;
+  icon: "youtube" | "arrow";
+  href: string;
+  photo: string;
+  theme: "dark" | "light";
+};
+
+/** Banner principal, no topo, com a foto. */
+export const hero: Banner = {
+  event: "hero_youtube",
+  eyebrow: profile.topics.join(" · "),
+  title: profile.headline,
+  cta: "Assistir no YouTube",
+  icon: "youtube",
+  href: "https://www.youtube.com/@itallomota1?sub_confirmation=1",
+  photo: "/itallo-evento.jpg",
+  theme: "dark",
+};
+
+/** Banner de vagas, logo abaixo dos cards das redes. */
+export const jobs: Banner = {
+  event: "vagas_cppem",
+  eyebrow: "Trabalhe conosco",
+  title: "Faça parte do time CPPEM",
+  text: "Veja as vagas abertas e venha construir com a gente.",
+  cta: "Ver vagas",
+  icon: "arrow",
+  href: "https://vagas.cppem.com.br",
+  photo: "/itallo-time.jpg",
+  theme: "light",
+};
+
+/** Assinatura do grupo no rodapé. */
+export const group = {
+  name: "CPPEM",
+};
+
+/** Cards grandes da página. A ordem aqui é a ordem na página. */
+export const socials: SocialLink[] = [
+  {
+    network: "instagram",
+    label: "Instagram",
+    handle: "@itallomota1",
+    blurb: "Bastidores e conteúdo do dia a dia",
+    cta: "Seguir",
+    href: "https://www.instagram.com/itallomota1",
+  },
+  {
+    network: "linkedin",
+    label: "LinkedIn",
+    handle: "in/itallomota1",
+    blurb: "Carreira, negócios e conexões profissionais",
+    cta: "Conectar",
+    href: "https://www.linkedin.com/in/itallomota1",
+  },
+];
+
+/** Redes que aparecem só como ícones no rodapé. */
+export const footerSocials: FooterLink[] = [
+  {
+    network: "youtube",
+    label: "YouTube",
+    handle: "@itallomota1",
+    href: "https://www.youtube.com/@itallomota1?sub_confirmation=1",
+  },
+  {
+    network: "tiktok",
+    label: "TikTok",
+    handle: "@itallo.mota",
+    href: "https://www.tiktok.com/@itallo.mota",
+  },
+  {
+    network: "threads",
+    label: "Threads",
+    handle: "@itallomota1",
+    href: "https://www.threads.com/@itallomota1",
+  },
+  {
+    network: "facebook",
+    label: "Facebook",
+    handle: "Itallo Mota",
+    href: "https://www.facebook.com/profile.php?id=100091955285228",
+  },
+];

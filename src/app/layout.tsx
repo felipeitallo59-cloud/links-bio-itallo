@@ -1,5 +1,5 @@
 import type { Metadata, Viewport } from "next";
-import { Manrope, Mrs_Saint_Delafield, Poppins } from "next/font/google";
+import { Manrope, Poppins, Yellowtail } from "next/font/google";
 import { Analytics } from "@vercel/analytics/next";
 import { basePath, profile } from "@/data/links";
 import "./globals.css";
@@ -16,8 +16,8 @@ const poppins = Poppins({
   weight: ["500", "600"],
 });
 
-const signature = Mrs_Saint_Delafield({
-  variable: "--font-mrs",
+const signature = Yellowtail({
+  variable: "--font-yellowtail",
   subsets: ["latin"],
   weight: "400",
 });

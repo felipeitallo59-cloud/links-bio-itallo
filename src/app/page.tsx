@@ -17,7 +17,7 @@ export default function Home() {
     <div className="flex min-h-dvh flex-col">
       {/* Cabeçalho preto com a assinatura, como no modelo de referência */}
       <header className="bg-black px-4 pb-1 pt-2.5 text-center">
-        <h1 className="font-signature text-[40px] leading-none text-white sm:text-[46px]">
+        <h1 className="font-signature text-[34px] leading-none text-white sm:text-[38px]">
           {profile.name}
         </h1>
       </header>

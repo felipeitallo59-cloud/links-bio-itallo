@@ -1,4 +1,5 @@
 import Image from "next/image";
+import { JobsBanner } from "@/components/JobsBanner";
 import { NetworkIcon } from "@/components/NetworkIcon";
 import { PhotoBanner } from "@/components/PhotoBanner";
 import { SocialCard } from "@/components/SocialCard";
@@ -7,7 +8,6 @@ import {
   footerSocials,
   group,
   hero,
-  jobs,
   profile,
   socials,
 } from "@/data/links";
@@ -42,7 +42,7 @@ export default function Home() {
             className="rise md:col-span-2"
             style={{ animationDelay: `${80 + socials.length * 60}ms` }}
           >
-            <PhotoBanner banner={jobs} />
+            <JobsBanner />
           </div>
         </div>
       </main>

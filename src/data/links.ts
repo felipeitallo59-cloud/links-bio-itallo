@@ -63,17 +63,19 @@ export const hero: Banner = {
   theme: "dark",
 };
 
-/** Banner de vagas, logo abaixo dos cards das redes. */
-export const jobs: Banner = {
-  event: "vagas_cppem",
-  eyebrow: "Trabalhe conosco",
-  title: "Faça parte do nosso time",
-  text: "Veja as vagas abertas e venha construir com a gente.",
-  cta: "Ver vagas",
-  icon: "arrow",
-  href: "https://vagas.cppem.com.br",
-  photo: `${basePath}/itallo-time.jpg`,
-  theme: "light",
+/**
+ * Banner de vagas, no estilo do topo de vagas.cppem.com.br/carreiras:
+ * azul do Grupo Mota, foto da equipe ao fundo e o símbolo do grupo.
+ */
+export const jobs = {
+  event: "vagas_grupo_mota",
+  eyebrow: "Carreiras",
+  title: "Faça parte do",
+  highlight: "nosso time",
+  cta: "Ver vagas abertas",
+  href: "https://vagas.cppem.com.br/carreiras",
+  photo: `${basePath}/grupo-equipe.jpg`,
+  symbol: `${basePath}/grupo-simbolo.png`,
 };
 
 /** Assinatura do grupo no rodapé (logo branca com fundo transparente). */

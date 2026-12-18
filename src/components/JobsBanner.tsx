@@ -20,12 +20,14 @@ export function JobsBanner() {
         className="-z-20 object-cover opacity-25 transition duration-500 group-hover:scale-[1.03]"
       />
       <div className="absolute inset-0 -z-10 bg-gradient-to-b from-[#050f2b]/85 via-[#050f2b]/80 to-[#050f2b]" />
+      {/* Símbolo do grupo em vetor (SVG): nítido em qualquer tela. */}
       <Image
         src={jobs.symbol}
         alt=""
-        width={500}
-        height={500}
-        className="pointer-events-none absolute -right-16 top-1/2 -z-10 h-[150%] w-auto -translate-y-1/2 opacity-[0.08] md:-right-10 md:h-[170%]"
+        width={3000}
+        height={3000}
+        unoptimized
+        className="pointer-events-none absolute right-4 top-1/2 -z-10 h-[72%] w-auto -translate-y-1/2 opacity-[0.13] sm:right-8 md:right-14 md:h-[78%]"
       />
 
       <div className="flex min-h-[240px] flex-col justify-center p-6 sm:min-h-[280px] sm:p-9 md:min-h-[320px] md:p-12">

@@ -75,7 +75,7 @@ export const jobs = {
   cta: "Ver vagas abertas",
   href: "https://vagas.cppem.com.br/carreiras",
   photo: `${basePath}/grupo-equipe.jpg`,
-  symbol: `${basePath}/grupo-simbolo.png`,
+  symbol: `${basePath}/grupo-simbolo.svg`,
 };
 
 /** Assinatura do grupo no rodapé (logo branca com fundo transparente). */

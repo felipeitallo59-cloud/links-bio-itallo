@@ -3,7 +3,6 @@
 @theme inline {
   --font-sans: var(--font-manrope), system-ui, sans-serif;
   --font-signature: var(--font-mrs), cursive;
-  --font-brand: var(--font-marcellus), sans-serif;
 }
 
 html {

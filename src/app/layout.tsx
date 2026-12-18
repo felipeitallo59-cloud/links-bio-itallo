@@ -1,5 +1,5 @@
 import type { Metadata, Viewport } from "next";
-import { Manrope, Marcellus_SC, Mrs_Saint_Delafield } from "next/font/google";
+import { Manrope, Mrs_Saint_Delafield } from "next/font/google";
 import { Analytics } from "@vercel/analytics/next";
 import { basePath, profile } from "@/data/links";
 import "./globals.css";
@@ -11,17 +11,6 @@ const sans = Manrope({
 
 const signature = Mrs_Saint_Delafield({
   variable: "--font-mrs",
-  subsets: ["latin"],
-  weight: "400",
-});
-
-/**
- * Fonte do nome "CPPEM" no rodapé: a gratuita mais próxima da fonte da marca.
- * Quando houver o arquivo oficial, coloque em src/fonts/ e use next/font/local
- * apontando a variável "--font-brand" do globals.css para ela.
- */
-const brand = Marcellus_SC({
-  variable: "--font-marcellus",
   subsets: ["latin"],
   weight: "400",
 });
@@ -57,7 +46,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
     <html
       lang="pt-BR"
-      className={`${sans.variable} ${signature.variable} ${brand.variable} antialiased`}
+      className={`${sans.variable} ${signature.variable} antialiased`}
     >
       <body>
         {children}

@@ -67,7 +67,7 @@ export const hero: Banner = {
 export const jobs: Banner = {
   event: "vagas_cppem",
   eyebrow: "Trabalhe conosco",
-  title: "Faça parte do time CPPEM",
+  title: "Faça parte do nosso time",
   text: "Veja as vagas abertas e venha construir com a gente.",
   cta: "Ver vagas",
   icon: "arrow",

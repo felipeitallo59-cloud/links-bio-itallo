@@ -20,10 +20,15 @@ export const profile = {
   seoTitle: "Itallo Mota | Negócios, Hábitos, Finanças e Fé",
   /** Meta description (~150 caracteres), fiel ao conteúdo da página. */
   description:
-    "Site oficial de Itallo Mota: negócios, hábitos, finanças e fé. Acesse YouTube, Instagram, LinkedIn, TikTok, Threads e Facebook em um só lugar.",
+    "Site oficial de Itallo Mota, empreendedor de Caruaru (PE) e sócio do Grupo Mota. Negócios, hábitos, finanças e fé, com todos os canais em um só lugar.",
+  /** Fatos verificados, informados pelo próprio Itallo. */
+  jobTitle: "Sócio do Grupo Mota",
+  occupation: "Empreendedor",
+  city: "Caruaru",
+  region: "PE",
   /** Resposta direta da seção "Sobre" (visível na página e lida por buscadores e IAs). */
   about:
-    "Itallo Mota compartilha o que aprende sobre negócios, hábitos, finanças e fé. Os canais oficiais dele são o YouTube, o Instagram, o LinkedIn, o TikTok, o Threads e o Facebook, todos reunidos nesta página.",
+    "Itallo Mota é empreendedor de Caruaru, em Pernambuco, e sócio do Grupo Mota. Ele compartilha o que aprende sobre negócios, hábitos, finanças e fé no YouTube, no Instagram, no LinkedIn, no TikTok, no Threads e no Facebook, todos reunidos nesta página.",
 };
 
 /** Endereço público e canônico desta página. */

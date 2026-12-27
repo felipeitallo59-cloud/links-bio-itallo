@@ -1,5 +1,6 @@
 import Image from "next/image";
 import { JobsBanner } from "@/components/JobsBanner";
+import { JsonLd } from "@/components/JsonLd";
 import { NetworkIcon } from "@/components/NetworkIcon";
 import { PhotoBanner } from "@/components/PhotoBanner";
 import { SocialCard } from "@/components/SocialCard";
@@ -15,6 +16,7 @@ import {
 export default function Home() {
   return (
     <div className="flex min-h-dvh flex-col">
+      <JsonLd />
       {/* Cabeçalho preto com a assinatura, como no modelo de referência */}
       <header className="bg-black px-4 pb-1 pt-2.5 text-center">
         <h1 className="font-signature text-[34px] leading-none text-white sm:text-[38px]">
@@ -48,6 +50,15 @@ export default function Home() {
       </main>
 
       <footer className="bg-black px-4 pb-8 pt-10 text-center">
+        {/* Texto em HTML puro: é o que buscadores e IAs leem para saber quem é a pessoa. */}
+        <section aria-labelledby="sobre" className="mx-auto mb-9 max-w-[440px]">
+          <h2 id="sobre" className="text-sm font-bold text-white/80">
+            {`Sobre ${profile.name}`}
+          </h2>
+          <p className="mt-2 text-pretty text-[13px] leading-relaxed text-white/55">
+            {profile.about}
+          </p>
+        </section>
         <nav aria-label="Outras redes" className="flex justify-center gap-4">
           {footerSocials.map((link) => (
             <TrackedLink

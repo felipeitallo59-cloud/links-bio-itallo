@@ -16,9 +16,18 @@ export const profile = {
   /** Usada na prévia de compartilhamento (WhatsApp, redes). */
   photo: `${basePath}/itallo.jpg`,
   siteUrl: "https://itallomota.com.br",
+  /** Título da aba e do resultado no Google: o nome vem primeiro (busca pelo nome). */
+  seoTitle: "Itallo Mota | Negócios, Hábitos, Finanças e Fé",
+  /** Meta description (~150 caracteres), fiel ao conteúdo da página. */
   description:
-    "Negócios, hábitos, finanças e fé. Todos os canais de Itallo Mota em um só lugar.",
+    "Site oficial de Itallo Mota: negócios, hábitos, finanças e fé. Acesse YouTube, Instagram, LinkedIn, TikTok, Threads e Facebook em um só lugar.",
+  /** Resposta direta da seção "Sobre" (visível na página e lida por buscadores e IAs). */
+  about:
+    "Itallo Mota compartilha o que aprende sobre negócios, hábitos, finanças e fé. Os canais oficiais dele são o YouTube, o Instagram, o LinkedIn, o TikTok, o Threads e o Facebook, todos reunidos nesta página.",
 };
+
+/** Endereço público e canônico desta página. */
+export const pageUrl = `${profile.siteUrl}${basePath}`;
 
 export type Network =
   | "youtube"
